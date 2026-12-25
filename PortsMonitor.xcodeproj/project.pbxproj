@@ -32,7 +32,7 @@
 		A00000000000000000000022 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
 			PRODUCT_BUNDLE_IDENTIFIER = dev.portsmonitor;
 			CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
-			INFOPLIST_KEY_LSUIElement = YES;
+			INFOPLIST_KEY_LSBackgroundOnly = YES;
 			INFOPLIST_KEY_CFBundleDisplayName = "Ports Monitor";
 			LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
 		}; };
