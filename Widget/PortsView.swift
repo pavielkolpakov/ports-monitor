@@ -34,6 +34,9 @@ struct PortsView: View {
                     Text(verbatim: "\(row.port)").font(.callout.monospacedDigit().bold())
                     Text(row.name).font(.callout).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)
                     Spacer()
+                    if let usage = row.usage {
+                        Text(verbatim: usage.summary).font(.caption2.monospacedDigit()).foregroundStyle(.secondary).fixedSize()
+                    }
                     stopButton(row)
                 }
             }

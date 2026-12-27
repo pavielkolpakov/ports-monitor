@@ -12,6 +12,7 @@ struct PortEntry: Codable, Hashable {
     let name: String
     let isSystem: Bool
     var processes: [PortProcess]
+    var usage: PortUsage?
 
     func isSameRow(as other: PortEntry?) -> Bool {
         port == other?.port && name == other?.name

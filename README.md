@@ -5,6 +5,7 @@ A macOS desktop widget that shows which processes are listening on your dev port
 ## Features
 
 - Lists the port and the app or project using it, e.g. `5173 node · my-app`
+- Shows CPU and memory use at the last refresh, for the processes holding the port
 - Stop a process in two clicks, with **Force quit** if it ignores the request
 - Watches common dev ports by default, plus the 10 ports after each one, for servers that move from 8080 to 8081
 - Each widget can watch its own ports

@@ -21,7 +21,7 @@ enum Helper {
         log.notice("\(name, privacy: .public) started in \(Bundle.main.bundleIdentifier ?? "?", privacy: .public)")
         do {
             let outcome = try await job()
-            let entries = try PortScanner.scan()
+            let entries = try await PortScanner.addUsage(to: PortScanner.scan())
             try Snapshot(date: .now, entries: entries, message: outcome.message, stuck: outcome.stuck).save()
             log.notice("\(name, privacy: .public) ok: \(entries.count) ports, \(outcome.message ?? "-", privacy: .public), \(String(describing: ContinuousClock.now - start), privacy: .public)")
         } catch {
